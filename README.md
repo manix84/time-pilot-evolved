@@ -1,47 +1,48 @@
-🕹️ Time Pilot Evolved
+# 🕹️ Time Pilot Evolved
 
-Time Pilot Evolved is an expanded, modern interpretation of the classic Time Pilot arcade experience, built with React, TypeScript, Vite, and the open-source Arcade-Engine canvas package.
+**Time Pilot Evolved** is an expanded, modern interpretation of the classic Time Pilot arcade experience, built with React, TypeScript, Vite, and the open-source Arcade-Engine canvas package.
 
 Evolved builds upon the original Time Pilot project, preserving its fast-paced, era-spanning aerial combat while introducing a platform for new gameplay mechanics, expanded combat, multiplayer arenas, cooperative play, optional PvP, power-ups, additional enemies, and new challenges.
 
 The project is designed to remain lightweight, accessible, installable, and playable across desktop, mobile, and gamepad-enabled devices, without requiring an account or a permanent connection to a server for single-player gameplay.
 
-🎯 Project Philosophy
+## 🎯 Project Philosophy
 
 Time Pilot Evolved is not intended to be a strict recreation of the original arcade game. Instead, it explores what Time Pilot could become if its core gameplay continued to evolve.
 
 The project follows several core principles:
 
-- Preserve the arcade experience — fast, responsive gameplay that is easy to learn but difficult to master.
-- Evolve rather than replace — build upon the existing mechanics instead of abandoning what makes Time Pilot enjoyable.
-- Single-player first — multiplayer should enhance the game, not become a requirement.
-- Play anywhere — support desktop, mobile, keyboard, touch, and gamepad controls.
-- Offline by design — single-player gameplay should remain available without an internet connection.
-- Multiplayer without barriers — no mandatory accounts, complicated matchmaking, or unnecessary setup.
-- Privacy by design — avoid persistent multiplayer data storage and unnecessary collection of player information.
-- Extensible architecture — make it straightforward to introduce new eras, enemies, weapons, power-ups, and game modes.
-- No pay-to-win mechanics — gameplay progression and advantages should be earned through playing.
+- **Preserve the arcade experience** — fast, responsive gameplay that is easy to learn but difficult to master.
+- **Evolve rather than replace** — build upon the existing mechanics instead of abandoning what makes Time Pilot enjoyable.
+- **Single-player first** — multiplayer should enhance the game, not become a requirement.
+- **Play anywhere** — support desktop, mobile, keyboard, touch, and gamepad controls.
+- **Offline by design** — single-player gameplay should remain available without an internet connection.
+- **Multiplayer without barriers** — no mandatory accounts, complicated matchmaking, or unnecessary setup.
+- **Privacy by design** — avoid persistent multiplayer data storage and unnecessary collection of player information.
+- **Extensible architecture** — make it straightforward to introduce new eras, enemies, weapons, power-ups, and game modes.
+- **No pay-to-win mechanics** — gameplay progression and advantages should be earned through playing.
 
-🕰️ Project History
+## 🕰️ Project History
 
-The original Time Pilot started as a browser-game experiment on September 13, 2012.
+The original Time Pilot started as a browser-game experiment on **September 13, 2012**.
 
-Development paused on November 3, 2013, leaving the prototype unfinished for more than a decade.
+Development paused on **November 3, 2013**, leaving the prototype unfinished for more than a decade.
 
-On May 11, 2026, development resumed with the goal of completing the game properly while preserving its original canvas-era feel. The project was modernized using React, TypeScript, Vite, and a reusable canvas engine that eventually became the standalone Arcade-Engine npm package.
+On **May 11, 2026**, development resumed with the goal of completing the game properly while preserving its original canvas-era feel. The project was modernized using React, TypeScript, Vite, and a reusable canvas engine that eventually became the standalone Arcade-Engine npm package.
 
-On December 29, 2026, Time Pilot Evolved was established as a separate project, allowing development to move beyond the traditional Time Pilot experience without compromising the original game's identity.
+On **December 29, 2026**, Time Pilot Evolved was established as a separate project, allowing development to move beyond the traditional Time Pilot experience without compromising the original game's identity.
 
-Project| Purpose
-Time Pilot| A modernized interpretation of the traditional arcade experience.
-Time Pilot Evolved| An expanded arcade experience with new mechanics, multiplayer, and experimental gameplay.
-Arcade-Engine| The reusable canvas game engine powering both projects.
+| Project | Purpose |
+| --- | --- |
+| Time Pilot | A modernized interpretation of the traditional arcade experience. |
+| Time Pilot Evolved | An expanded arcade experience with new mechanics, multiplayer, and experimental gameplay. |
+| Arcade-Engine | The reusable canvas game engine powering both projects. |
 
-✨ Existing Features
+## ✨ Existing Features
 
 Time Pilot Evolved inherits the foundation established by the original Time Pilot project.
 
-🎮 Gameplay
+### 🎮 Gameplay
 
 - Canvas-based, era-spanning arcade combat.
 - Era-specific enemies, bosses, projectiles, and environmental objects.
@@ -56,7 +57,7 @@ Time Pilot Evolved inherits the foundation established by the original Time Pilo
 - Watchable attract-mode gameplay demonstrations.
 - Interrupted single-player session restoration.
 
-🎛️ Controls and Accessibility
+### 🎛️ Controls and Accessibility
 
 - Directional keyboard controls using arrow keys or WASD.
 - Traditional rotational keyboard controls.
@@ -70,7 +71,7 @@ Time Pilot Evolved inherits the foundation established by the original Time Pilo
 - Localized menus, era descriptions, and showcase labels.
 - Configurable music and sound-effect volume.
 
-🎨 Presentation
+### 🎨 Presentation
 
 - Animated startup preroll.
 - Canvas-rendered menus, dialogues, HUD, and achievement notifications.
@@ -81,7 +82,7 @@ Time Pilot Evolved inherits the foundation established by the original Time Pilo
 - Configurable visual filter settings.
 - Pixelated gameplay scaling independent of UI scaling.
 
-📱 Platform Support
+### 📱 Platform Support
 
 - Desktop and mobile browser support.
 - Installable Progressive Web App.
@@ -91,7 +92,7 @@ Time Pilot Evolved inherits the foundation established by the original Time Pilo
 - Safe application updates from the root menu.
 - Public showcase and about pages.
 
-🛠️ Development
+### 🛠️ Development
 
 - React and TypeScript application architecture.
 - Vite development and production builds.
@@ -108,17 +109,17 @@ Time Pilot Evolved inherits the foundation established by the original Time Pilo
 - Local pre-commit version bumping.
 - CI checks for tests, linting, and type checking.
 
-🚧 Development Roadmap
+## 🚧 Development Roadmap
 
 The following features represent the planned direction of Time Pilot Evolved. They are not necessarily available in the current release.
 
-🌐 Multiplayer
+### 🌐 Multiplayer
 
 Multiplayer will allow players to share the same Time Pilot arena while retaining the fast-paced arcade gameplay of the original game.
 
 The initial implementation will focus on lightweight, low-latency multiplayer without mandatory accounts or persistent multiplayer storage.
 
-Public Arenas
+#### Public Arenas
 
 Players will be able to join public multiplayer arenas and encounter other players progressing through the same era.
 
@@ -134,7 +135,7 @@ Players will be able to join public multiplayer arenas and encounter other playe
 
 Players progressing into another era will transition into the corresponding multiplayer arena.
 
-Private Rooms
+#### Private Rooms
 
 Players will be able to create private multiplayer rooms for friends and family.
 
@@ -152,7 +153,7 @@ Planned features include:
 
 Private rooms should remain isolated from public arenas while allowing players to progress through different eras together or independently.
 
-Cooperative PvE
+#### Cooperative PvE
 
 Player-versus-environment gameplay will be the default multiplayer experience.
 
@@ -167,7 +168,7 @@ Players will be able to:
 
 Friendly fire will be disabled by default.
 
-Optional PvP
+#### Optional PvP
 
 Player-versus-player combat will be an optional multiplayer mode.
 
@@ -184,34 +185,35 @@ Potential features include:
 
 PvP participation must be explicitly enabled. Players who only want cooperative gameplay should not be forced into competitive combat.
 
-⚡ Power-ups and Bonuses
+### ⚡ Power-ups and Bonuses
 
 Evolved will introduce additional collectible power-ups and bonuses that expand combat without removing the simplicity of the original controls.
 
 Potential power-ups include:
 
-Power-up| Effect
-Rapid Fire| Temporarily increases weapon firing speed.
-Spread Shot| Fires additional projectiles at different angles.
-Double Shot| Fires parallel projectiles.
-Homing Missiles| Launches projectiles that track enemies.
-Rear Gunner| Enables rear-facing weapon fire.
-Shield| Absorbs incoming damage.
-Invulnerability| Provides temporary immunity to damage.
-Speed Boost| Temporarily increases movement speed.
-Time Slow| Temporarily slows enemy movement and projectiles in supported modes.
-Score Multiplier| Increases points earned during its active period.
-Extra Life| Awards an additional player life.
-Smart Bomb| Damages or destroys nearby hostile entities.
-Repair| Restores aircraft health in modes that support damage-based survival.
-Wingman| Temporarily provides an AI-controlled allied aircraft.
-Mystery Bonus| Grants a randomly selected bonus.
+| Power-up | Effect |
+| --- | --- |
+| Rapid Fire | Temporarily increases weapon firing speed. |
+| Spread Shot | Fires additional projectiles at different angles. |
+| Double Shot | Fires parallel projectiles. |
+| Homing Missiles | Launches projectiles that track enemies. |
+| Rear Gunner | Enables rear-facing weapon fire. |
+| Shield | Absorbs incoming damage. |
+| Invulnerability | Provides temporary immunity to damage. |
+| Speed Boost | Temporarily increases movement speed. |
+| Time Slow | Temporarily slows enemy movement and projectiles in supported modes. |
+| Score Multiplier | Increases points earned during its active period. |
+| Extra Life | Awards an additional player life. |
+| Smart Bomb | Damages or destroys nearby hostile entities. |
+| Repair | Restores aircraft health in modes that support damage-based survival. |
+| Wingman | Temporarily provides an AI-controlled allied aircraft. |
+| Mystery Bonus | Grants a randomly selected bonus. |
 
 Power-ups should support configurable durations, rarity, stacking rules, era restrictions, visual effects, sound effects, and multiplayer compatibility.
 
 Not every power-up needs to be available in every era or game mode.
 
-✈️ Expanded Aircraft and Combat
+### ✈️ Expanded Aircraft and Combat
 
 The original aircraft and combat mechanics will remain the foundation of the game, with additional variety introduced over time.
 
@@ -234,7 +236,7 @@ Potential additions include:
 
 Aircraft unlocks and upgrades should be balanced to preserve the accessibility and skill-based nature of arcade gameplay.
 
-🕰️ Additional Eras
+### 🕰️ Additional Eras
 
 The game will retain its existing era-based progression while providing an extensible foundation for additional time periods.
 
@@ -255,22 +257,23 @@ Each era may introduce its own aircraft, enemies, bosses, environmental hazards,
 
 Era progression should be data-driven wherever practical, allowing additional eras to be introduced without rewriting the core game systems.
 
-🎯 Additional Game Modes
+### 🎯 Additional Game Modes
 
 The existing arcade experience will remain available alongside potential new game modes.
 
-Game Mode| Description
-Classic| Traditional Time Pilot-inspired arcade gameplay.
-Evolved| Expanded gameplay featuring additional enemies, weapons, and power-ups.
-Endless| Survive increasingly difficult waves of enemies.
-Survival| Survive for as long as possible with limited resources.
-Boss Rush| Fight successive bosses across multiple eras.
-Time Attack| Earn as many points as possible within a time limit.
-Cooperative| Play alongside other players against AI-controlled enemies.
-PvP| Compete against other players in dedicated or explicitly enabled arenas.
-Custom| Configure gameplay rules, difficulty, eras, and available mechanics.
+| Game Mode | Description |
+| --- | --- |
+| Classic | Traditional Time Pilot-inspired arcade gameplay. |
+| Evolved | Expanded gameplay featuring additional enemies, weapons, and power-ups. |
+| Endless | Survive increasingly difficult waves of enemies. |
+| Survival | Survive for as long as possible with limited resources. |
+| Boss Rush | Fight successive bosses across multiple eras. |
+| Time Attack | Earn as many points as possible within a time limit. |
+| Cooperative | Play alongside other players against AI-controlled enemies. |
+| PvP | Compete against other players in dedicated or explicitly enabled arenas. |
+| Custom | Configure gameplay rules, difficulty, eras, and available mechanics. |
 
-🏆 Progression and Challenges
+### 🏆 Progression and Challenges
 
 Potential additions to the existing achievement and scoring systems include:
 
@@ -290,73 +293,87 @@ Potential additions to the existing achievement and scoring systems include:
 
 Progression should remain local-first wherever possible, with optional online functionality.
 
-🗺️ Implementation Plan
+## 🗺️ Implementation Plan
 
 Development will be divided into incremental phases so that the game remains playable throughout the evolution process.
 
-Phase| Focus| Status
-0| Establish Time Pilot Evolved as an independent project| In progress
-1| Refactor gameplay systems for extensibility| Planned
-2| Introduce multiplayer networking and remote player rendering| Planned
-3| Public arenas and private room invitations| Planned
-4| Shared cooperative PvE gameplay| Planned
-5| Expanded power-ups and bonus systems| Planned
-6| Optional PvP gameplay| Planned
-7| Additional aircraft, enemies, and eras| Planned
-8| Expanded game modes, progression, and challenges| Planned
-9| Multiplayer optimization, balancing, and accessibility improvements| Planned
+| Phase | Focus | Status |
+| --- | --- | --- |
+| 0 | Establish Time Pilot Evolved as an independent project | In progress |
+| 1 | Refactor gameplay systems for extensibility | Planned |
+| 2 | Introduce multiplayer networking and remote player rendering | Planned |
+| 3 | Public arenas and private room invitations | Planned |
+| 4 | Shared cooperative PvE gameplay | Planned |
+| 5 | Expanded power-ups and bonus systems | Planned |
+| 6 | Optional PvP gameplay | Planned |
+| 7 | Additional aircraft, enemies, and eras | Planned |
+| 8 | Expanded game modes, progression, and challenges | Planned |
+| 9 | Multiplayer optimization, balancing, and accessibility improvements | Planned |
 
 The order and scope of these phases may change as features are developed and tested.
 
-📸 Screenshots
+## 📸 Screenshots
 
 The following screenshots demonstrate the gameplay foundation inherited from the original Time Pilot project. Updated screenshots will be added as Evolved-specific features become available.
 
-Preroll flyby| Achievement unlock| Root menu
-"<img src="public/screenshots/time-pilot-preroll-flyby.png" alt="Time Pilot preroll flyby" width="260" />" (public/screenshots/time-pilot-preroll-flyby.png)| "<img src="public/screenshots/time-pilot-gameplay-achievement.png" alt="Time Pilot gameplay with achievement popup" width="260" />" (public/screenshots/time-pilot-gameplay-achievement.png)| "<img src="public/screenshots/time-pilot-root-menu.png" alt="Time Pilot root menu over attract demo" width="260" />" (public/screenshots/time-pilot-root-menu.png)
-Animated startup sequence.| Arcade gameplay and achievement notifications.| Canvas-rendered menu over the attract demo.
+| Preroll flyby | Achievement unlock | Root menu |
+| :---: | :---: | :---: |
+| [<img src="public/screenshots/time-pilot-preroll-flyby.png" alt="Time Pilot preroll flyby" width="260" />](public/screenshots/time-pilot-preroll-flyby.png) | [<img src="public/screenshots/time-pilot-gameplay-achievement.png" alt="Time Pilot gameplay with achievement popup" width="260" />](public/screenshots/time-pilot-gameplay-achievement.png) | [<img src="public/screenshots/time-pilot-root-menu.png" alt="Time Pilot root menu over attract demo" width="260" />](public/screenshots/time-pilot-root-menu.png) |
+| Animated startup sequence. | Arcade gameplay and achievement notifications. | Canvas-rendered menu over the attract demo. |
 
-🚀 Quick Start
+## 🚀 Quick Start
 
 Install dependencies:
 
+```bash
 npm install
+```
 
 Run the development server:
 
+```bash
 npm run dev
+```
 
 Build for production:
 
+```bash
 npm run build
+```
 
 Preview the production build:
 
+```bash
 npm run preview
+```
 
 Run the optional high-score API:
 
+```bash
 npm run api
+```
 
-During local development, Vite proxies "/api/*" to "http://localhost:8787" by default.
+During local development, Vite proxies `/api/*` to `http://localhost:8787` by default.
 
-If the default API port is busy, "npm run api" automatically attempts to use the next available port and writes the URL for Vite to use.
+If the default API port is busy, `npm run api` automatically attempts to use the next available port and writes the URL for Vite to use.
 
-Set "HIGH_SCORE_API_URL" before running the development server if the API is hosted elsewhere.
+Set `HIGH_SCORE_API_URL` before running the development server if the API is hosted elsewhere.
 
-Set "VITE_API_MODE=offline" when building a static, local-only release that should not contact backend APIs.
+Set `VITE_API_MODE=offline` when building a static, local-only release that should not contact backend APIs.
 
-The production build also publishes the Storybook reference site to "dist/stories", exposing it under "/stories/" relative to the deployment base path.
+The production build also publishes the Storybook reference site to `dist/stories`, exposing it under `/stories/` relative to the deployment base path.
 
 Multiplayer development and deployment commands will be documented when the multiplayer relay is implemented.
 
-📦 Arcade-Engine
+## 📦 Arcade-Engine
 
-Time Pilot Evolved uses the reusable canvas engine provided by the public npm package ""arcade-engine"" (https://www.npmjs.com/package/arcade-engine).
+Time Pilot Evolved uses the reusable canvas engine provided by the public npm package [`arcade-engine`](https://www.npmjs.com/package/arcade-engine).
 
 Arcade-Engine provides the underlying canvas arena, animation tickers, sound wrappers, geometry and collision helpers, viewport helpers, and debug-vector rendering.
 
+```ts
 import { GameArena, Sound, Ticker, helpers } from "arcade-engine";
+```
 
 This repository is responsible for game-specific functionality, including:
 
@@ -376,13 +393,13 @@ Reusable engine functionality should be developed in the standalone Arcade-Engin
 
 Game-specific multiplayer rules and gameplay mechanics should remain within Time Pilot Evolved unless they provide a clear benefit to other Arcade-Engine consumers.
 
-🧠 Architecture
+## 🧠 Architecture
 
 The architecture deliberately keeps React out of the game loop.
 
 - React handles application lifecycle, layout, and composition.
-- "useTimePilot" creates and destroys the game instance.
-- "TimePilot" owns the game context and wires systems together.
+- `useTimePilot` creates and destroys the game instance.
+- `TimePilot` owns the game context and wires systems together.
 - Entities, factories, controllers, HUD, and systems use explicit typed contracts.
 - Entities and factories receive their context rather than reading a global singleton.
 - Simulation uses Arcade-Engine's fixed-step 50Hz ticker.
@@ -392,7 +409,7 @@ The architecture deliberately keeps React out of the game loop.
 - Canvas rendering provides predictable paint ordering.
 - Multiplayer networking will operate independently of the rendering and simulation tickers.
 
-Planned Architecture Extensions
+### Planned Architecture Extensions
 
 Evolved will progressively introduce dedicated systems for:
 
@@ -411,10 +428,11 @@ Evolved will progressively introduce dedicated systems for:
 
 Where practical, these systems should be configuration-driven rather than dependent on large conditional blocks or hard-coded era-specific behaviour.
 
-🌐 Multiplayer Architecture
+## 🌐 Multiplayer Architecture
 
 The proposed multiplayer architecture uses a lightweight WebSocket relay hosted on Cloudflare Workers, with Durable Objects providing isolated room coordination where required.
 
+```mermaid
 flowchart TD
     A[Player A] <-->|WebSocket| R[Cloudflare Worker]
     B[Player B] <-->|WebSocket| R
@@ -425,8 +443,9 @@ flowchart TD
 
     P --> E[Era-based room routing]
     Q --> F[Invitation-based room routing]
+```
 
-Relay Responsibilities
+### Relay Responsibilities
 
 The multiplayer relay should:
 
@@ -442,7 +461,7 @@ The multiplayer relay should:
 
 The relay should not be responsible for running the complete game simulation during the initial implementation.
 
-Ephemeral Networking
+### Ephemeral Networking
 
 The multiplayer system is intended to operate without persistent player or gameplay storage.
 
@@ -464,7 +483,7 @@ Durable Objects may be used for connection coordination without using their pers
 
 When a room becomes empty, its active gameplay session ends.
 
-Client Responsibilities
+### Client Responsibilities
 
 Each game client remains responsible for:
 
@@ -482,7 +501,7 @@ Network updates should be transmitted at a configurable rate independently of th
 
 Remote movement should use interpolation and, where appropriate, limited extrapolation to provide smooth movement despite variable network latency.
 
-Shared Gameplay Synchronization
+### Shared Gameplay Synchronization
 
 Displaying remote aircraft is only the first stage of multiplayer development.
 
@@ -505,7 +524,7 @@ A newly joined client may request the current arena snapshot from another connec
 
 Host migration and ownership transfer should be considered when players disconnect.
 
-Multiplayer Limitations
+### Multiplayer Limitations
 
 A lightweight relay architecture reduces infrastructure complexity and operating costs, but it does not provide the same cheat resistance as a fully authoritative multiplayer server.
 
@@ -515,7 +534,7 @@ Competitive PvP, trusted multiplayer leaderboards, and stronger anti-cheat prote
 
 Any such changes should be evaluated against the project's privacy, infrastructure, and accessibility goals.
 
-Connection Loss
+### Connection Loss
 
 Multiplayer connectivity should never unnecessarily prevent single-player gameplay.
 
@@ -530,11 +549,11 @@ When a connection is lost, the game should:
 
 The exact fallback behaviour may differ between cooperative, competitive, and private game modes.
 
-🏅 High Score Storage
+## 🏅 High Score Storage
 
 High scores remain local-first.
 
-The game immediately saves submitted scores to "localStorage", allowing score entry and leaderboard access without an internet connection.
+The game immediately saves submitted scores to `localStorage`, allowing score entry and leaderboard access without an internet connection.
 
 When the optional high-score API is available, eligible scores can be synchronized to the remote leaderboard and merged into the local score table.
 
@@ -542,38 +561,43 @@ If the API is unavailable, blocked, or offline, the game falls back to local sco
 
 The high-score API is independent of the multiplayer relay.
 
-PostgreSQL Configuration
+### PostgreSQL Configuration
 
-The inherited API supports PostgreSQL when "DATABASE_URL" is configured.
+The inherited API supports PostgreSQL when `DATABASE_URL` is configured.
 
+```bash
 DATABASE_URL=postgres://user:password@localhost:5432/time_pilot_evolved \
 HIGH_SCORE_SECRET=replace-with-a-long-secret \
 npm run api
+```
 
 A typical local configuration is:
 
+```dotenv
 DATABASE_URL=postgres://time_pilot_evolved:time_pilot_evolved@localhost:5432/time_pilot_evolved
 HIGH_SCORE_SECRET=replace-with-a-long-random-secret
 # DATABASE_SSL=true
+```
 
-The API loads ".env.local" and ".env" without overwriting variables already supplied by the shell or hosting platform.
+The API loads `.env.local` and `.env` without overwriting variables already supplied by the shell or hosting platform.
 
-Variable| Required| Purpose
-"DATABASE_URL"| For PostgreSQL| PostgreSQL connection string.
-"HIGH_SCORE_SECRET"| For remote score integrity| Stable secret used to sign run receipts.
-"CORS_ORIGIN"| Recommended| Allowed game website origin.
-"PORT"| Optional| API listening port.
-"DATABASE_SSL"| If required| Database TLS configuration.
-"HIGH_SCORE_API_URL"| Optional| Development API proxy destination.
-"VITE_API_MODE"| Optional| Set to "offline" for local-only builds.
+| Variable | Required | Purpose |
+| --- | --- | --- |
+| `DATABASE_URL` | For PostgreSQL | PostgreSQL connection string. |
+| `HIGH_SCORE_SECRET` | For remote score integrity | Stable secret used to sign run receipts. |
+| `CORS_ORIGIN` | Recommended | Allowed game website origin. |
+| `PORT` | Optional | API listening port. |
+| `DATABASE_SSL` | If required | Database TLS configuration. |
+| `HIGH_SCORE_API_URL` | Optional | Development API proxy destination. |
+| `VITE_API_MODE` | Optional | Set to `offline` for local-only builds. |
 
-If the database connection URL already contains SSL configuration, that configuration takes precedence over "DATABASE_SSL".
+If the database connection URL already contains SSL configuration, that configuration takes precedence over `DATABASE_SSL`.
 
-If PostgreSQL is not configured or is unavailable, the inherited API can fall back to "data/high-scores.json".
+If PostgreSQL is not configured or is unavailable, the inherited API can fall back to `data/high-scores.json`.
 
 JSON storage is intended for local development and small self-hosted installations. Production deployments should use PostgreSQL and a stable signing secret.
 
-Score Integrity
+### Score Integrity
 
 The inherited high-score implementation includes:
 
@@ -586,7 +610,7 @@ The inherited high-score implementation includes:
 
 These mechanisms provide best-effort protection against casual manipulation, rather than a guarantee of cheat-proof scores.
 
-Evolved Leaderboards
+### Evolved Leaderboards
 
 As new game modes are introduced, leaderboards should distinguish between different gameplay rules.
 
@@ -605,15 +629,15 @@ Scores from substantially different gameplay configurations should not be combin
 
 Evolved should use its own leaderboard and local storage namespaces to avoid conflicts with the original Time Pilot project.
 
-See "PRIVACY.md" (PRIVACY.md) for information about backend data storage.
+See [PRIVACY.md](PRIVACY.md) for information about backend data storage.
 
-📱 Installable PWA
+## 📱 Installable PWA
 
 Time Pilot Evolved inherits the Progressive Web App implementation from Time Pilot.
 
 The production build includes a web app manifest and service worker.
 
-Installed launches use the dedicated "/pwa/" route, rendering the game without the surrounding showcase interface.
+Installed launches use the dedicated `/pwa/` route, rendering the game without the surrounding showcase interface.
 
 The PWA supports:
 
@@ -636,20 +660,24 @@ Multiplayer sessions are not intended to be persistently restored. Players may r
 
 The PWA manifest identity, service worker cache names, installation identity, and local storage keys should be isolated from the original Time Pilot application so both games can coexist on the same device.
 
-⚛️ React Usage
+## ⚛️ React Usage
 
 Use the inherited game component as a regular React component:
 
+```tsx
 import TimePilotGame from "./components/TimePilotGame";
 
 function App() {
   return <TimePilotGame debug />;
 }
+```
 
 The component delegates engine lifecycle management to the game hook:
 
+```ts
 const { setContainerElement, pause, resume, restart, destroy } =
   useTimePilot({ debug: true });
+```
 
 React owns mounting and cleanup.
 
@@ -657,22 +685,23 @@ The game owns simulation, rendering, input, timing, and gameplay state.
 
 Existing internal component and hook names may be retained for compatibility while the project evolves.
 
-🎛️ Controls
+## 🎛️ Controls
 
-Input| Action
-Arrow keys / WASD| Directional movement or configured steering.
-"P"| Pause single-player gameplay.
-"Escape"| Open the root menu, return, or resume gameplay.
-"Backspace"| Return to the previous menu.
-"M"| Open the root menu.
-"+" / "="| Increase UI zoom.
-"-"| Decrease UI zoom.
-"0"| Reset UI zoom.
-Gamepad| Movement, firing, menu navigation, and configured actions.
-Touch and drag| Steer and fire.
-Two-finger tap| Open the menu.
-Three-finger tap| Request restart.
-Pinch| Adjust UI and gameplay zoom.
+| Input | Action |
+| --- | --- |
+| Arrow keys / WASD | Directional movement or configured steering. |
+| `P` | Pause single-player gameplay. |
+| `Escape` | Open the root menu, return, or resume gameplay. |
+| `Backspace` | Return to the previous menu. |
+| `M` | Open the root menu. |
+| `+` / `=` | Increase UI zoom. |
+| `-` | Decrease UI zoom. |
+| `0` | Reset UI zoom. |
+| Gamepad | Movement, firing, menu navigation, and configured actions. |
+| Touch and drag | Steer and fire. |
+| Two-finger tap | Open the menu. |
+| Three-finger tap | Request restart. |
+| Pinch | Adjust UI and gameplay zoom. |
 
 UI and gameplay zoom default to 100% and support values between 25% and 250% in 5% increments.
 
@@ -680,14 +709,16 @@ Additional controls may be introduced for secondary weapons, abilities, multipla
 
 Opening a menu during multiplayer should not pause the shared arena for other players.
 
-🧪 Quality Checks
+## 🧪 Quality Checks
 
 Run the existing development and CI checks:
 
+```bash
 npm test
 npm run lint
 npm run typecheck
 npm run build
+```
 
 The test suite uses Vitest, jsdom, and browser-backed Storybook tests.
 
@@ -723,7 +754,7 @@ Planned additional coverage includes:
 - Multiplayer relay load and rate-limit testing.
 - Compatibility with the original Time Pilot installation.
 
-🛠️ Debugging and Development Tools
+## 🛠️ Debugging and Development Tools
 
 The inherited debug menu provides:
 
@@ -740,11 +771,11 @@ The inherited debug menu provides:
 
 Runtime logging is disabled by default and supports the following thresholds:
 
-- "debug"
-- "info"
-- "warning"
-- "error"
-- "fatal"
+- `debug`
+- `info`
+- `warning`
+- `error`
+- `fatal`
 
 Planned Evolved debugging tools include:
 
@@ -763,10 +794,11 @@ Planned Evolved debugging tools include:
 
 Debug-enabled runs should remain ineligible for trusted competitive leaderboard submissions.
 
-🧭 Project Structure
+## 🧭 Project Structure
 
 The following represents the proposed project structure as Evolved develops. Some directories and modules are inherited, while others will be introduced during implementation.
 
+```text
 src/
   components/
     TimePilotGame.tsx
@@ -822,45 +854,49 @@ public/
 
 .github/
   workflows/
+```
 
 The final structure may change as existing modules are refactored and new functionality is introduced.
 
 Shared multiplayer contracts should be usable by both the browser client and relay without introducing browser-specific or server-specific dependencies.
 
-☁️ Hosting and Deployment
+## ☁️ Hosting and Deployment
 
 Time Pilot Evolved is intended to support lightweight, inexpensive hosting.
 
-Proposed Infrastructure
+### Proposed Infrastructure
 
-Component| Platform
-Game website| GitHub Pages
-Installable PWA| GitHub Pages
-Storybook reference| GitHub Pages
-Source code| GitHub
-CI and release automation| GitHub Actions
-Multiplayer relay| Cloudflare Workers
-Multiplayer room coordination| Cloudflare Durable Objects
-Local preferences and progression| Browser storage
-Local high scores| Browser storage
-Optional online high scores| Existing Node.js API and PostgreSQL
+| Component | Platform |
+| --- | --- |
+| Game website | GitHub Pages |
+| Installable PWA | GitHub Pages |
+| Storybook reference | GitHub Pages |
+| Source code | GitHub |
+| CI and release automation | GitHub Actions |
+| Multiplayer relay | Cloudflare Workers |
+| Multiplayer room coordination | Cloudflare Durable Objects |
+| Local preferences and progression | Browser storage |
+| Local high scores | Browser storage |
+| Optional online high scores | Existing Node.js API and PostgreSQL |
 
 The game client should remain independently deployable from the multiplayer relay.
 
 If the multiplayer service becomes unavailable, the website, installed PWA, and single-player gameplay should continue to function.
 
-Optional Self-Hosting
+### Optional Self-Hosting
 
 The inherited application supports serving the built game and high-score API from the same Node.js process.
 
+```bash
 npm run build
 npm start
+```
 
 This allows the game and optional high-score API to be deployed together on a compatible Node.js hosting platform.
 
 The multiplayer relay will be independently deployable, with self-hosted alternatives considered where practical.
 
-🔒 Privacy
+## 🔒 Privacy
 
 Time Pilot Evolved follows a local-first, privacy-conscious design.
 
@@ -880,9 +916,9 @@ Hosting providers may process connection metadata and operational logs. The mult
 
 Optional online leaderboards are a separate feature and may persist submitted scores and associated statistics.
 
-See "PRIVACY.md" (PRIVACY.md) for the project's privacy policy and data-storage breakdown.
+See [PRIVACY.md](PRIVACY.md) for the project's privacy policy and data-storage breakdown.
 
-🤝 Contributing
+## 🤝 Contributing
 
 Contributions, ideas, bug reports, and gameplay suggestions are welcome.
 
@@ -908,13 +944,13 @@ Reusable engine improvements should be contributed to Arcade-Engine where approp
 
 All contributed assets must have appropriate licensing and attribution.
 
-🔗 Related Projects
+## 🔗 Related Projects
 
-- "Arcade-Engine on npm" (https://www.npmjs.com/package/arcade-engine) — the reusable canvas game engine.
+- [Arcade-Engine on npm](https://www.npmjs.com/package/arcade-engine) — the reusable canvas game engine.
 - Time Pilot — the original project from which Time Pilot Evolved was derived.
 - Time Pilot Evolved — the expanded, experimental continuation of the original project.
 
-⚖️ Disclaimer
+## ⚖️ Disclaimer
 
 Time Pilot Evolved is an independent, unofficial project inspired by the classic Time Pilot arcade game.
 
@@ -922,10 +958,10 @@ It is not affiliated with, endorsed by, or sponsored by Konami or the original g
 
 All third-party trademarks, artwork, music, and other assets remain the property of their respective owners and are subject to their applicable licences.
 
-🚀 The Future of Time Pilot
+## 🚀 The Future of Time Pilot
 
 Time Pilot began as an unfinished browser-game experiment in 2012.
 
 Time Pilot Evolved is the next chapter: an opportunity to take that original idea beyond its traditional arcade roots, introduce new mechanics, bring players together, and explore entirely new eras.
 
-Same arcade spirit. New possibilities. Evolved.
+**Same arcade spirit. New possibilities. Evolved.**
